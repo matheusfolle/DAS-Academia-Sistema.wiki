@@ -6,7 +6,7 @@ Esta seção apresenta o diagrama de Casos de Uso geral do sistema, seguido pelo
 
 O diagrama a seguir ilustra as principais interações dos atores `Administrador` e `Cliente` com o sistema.
 
-<img width="601" height="321" alt="diagrama-uc" src="https://github.com/user-attachments/assets/0dbc04e9-8a71-42a0-883b-0547803baf75" />
+<img width="838" height="372" alt="dgcasos" src="https://github.com/user-attachments/assets/8590f4d5-2d77-4fa3-8549-1ebcf6f1f21d" />
 
 ### 2.2. Detalhamento do Caso de Uso
 
