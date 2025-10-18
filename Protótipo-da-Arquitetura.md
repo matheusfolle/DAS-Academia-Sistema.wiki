@@ -37,3 +37,48 @@ case "1":
             objetivo = Objective.HYPERTROPHY;
             break;
     }
+
+---
+
+### Recorte 2: A Transição (View -> Controller)
+
+O segundo recorte é a linha-chave onde a **View** finaliza seu trabalho e aciona o **Controller**, passando os dados que acabou de coletar. Note que a `View` não sabe *o que* o Controller fará com esses dados.
+
+**Arquivo:** `src/view/CustomerView.java` (continuação do `case "1":`)
+
+```java
+    // ... (continuação do código acima) ...
+
+    // --- ESTA É A TRANSIÇÃO DA CAMADA 1 PARA A CAMADA 2 ---
+    controller.registerCustomer(nome, nascimento, objetivo);
+    
+    System.out.println("Cliente cadastrado com sucesso.");
+    break;
+
+---
+
+### Recorte 3: O Controller (Controller -> Model)
+
+O terceiro recorte é o método `registerCustomer` dentro da classe `CustomerController.java`. Ele mostra o **Controller** recebendo os dados da `View`, orquestrando a lógica de negócio e manipulando o **Model**:
+
+1.  Ele instancia um novo objeto `Customer` (o **Model**).
+2.  Ele persiste o novo objeto na lista `customers`.
+
+**Arquivo:** `src/controller/CustomerController.java`
+
+```java
+public class CustomerController {
+    private ArrayList customers;
+
+    public CustomerController(ArrayList listOfCustomers) {
+        this.customers = (listOfCustomers != null) ? listOfCustomers : new ArrayList();
+    }
+
+    // --- ESTA É A LÓGICA DA CAMADA 2 MANIPULANDO A CAMADA 3 ---
+    public void registerCustomer(String name, LocalDate birthDate, Objective objective) {
+        Customer c = new Customer(customers, name, birthDate, objective);
+        customers.add(c);
+    }
+
+    // ... (outros métodos do controller) ...
+}
