@@ -6,11 +6,7 @@ Esta seção apresenta o diagrama de Casos de Uso geral do sistema, seguido pelo
 
 O diagrama a seguir ilustra as principais interações dos atores `Administrador` e `Cliente` com o sistema.
 
-![Diagrama de Casos de Uso](https://github.com/matheusfolle/DAS-Academia-Sistema/blob/main/diagrama-uc.png?raw=true)
-
-*(**Nota:** Para o link acima funcionar, você precisa subir o diagrama que você criou com o nome `diagrama-uc.png` para a pasta principal do seu repositório na aba `<> Code`.)*
-
----
+<img width="601" height="321" alt="diagrama-uc" src="https://github.com/user-attachments/assets/0dbc04e9-8a71-42a0-883b-0547803baf75" />
 
 ### 2.2. Detalhamento do Caso de Uso
 
