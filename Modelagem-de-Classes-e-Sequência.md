@@ -26,4 +26,5 @@ O diagrama a seguir detalha o fluxo de interação do Caso de Uso `Cadastrar Cli
 
 Note a seta de retorno pontilhada (passo 5), que representa o **retorno de dados** (a instância `c` do novo cliente) do `Model` para o `Controller`, conforme solicitado nos requisitos da disciplina.
 
-*em desenvolvimento*
+<img width="811" height="681" alt="dgdesequencia" src="https://github.com/user-attachments/assets/81f3862d-3d18-4211-a90e-cb070e785ba5" />
+
