@@ -2,6 +2,14 @@
 
 Este documento representa o Documento de Arquitetura de Software (DAS) para o Sistema Gerenciador de Academia, como parte da avaliação da disciplina de Arquitetura de Software.
 
+## 👥 Integrantes
+
+* **RGM 8838988879:** Matheus Gustavo Saldanha Folle
+* **RGM 8838693500:** Matheus Müller dos Santos
+* **RGM 38263297:** Kalil Maciel Pock
+
+---
+
 ## 1. Requisitos
 
 Nesta seção, detalhamos os requisitos do sistema através de Estórias de Usuário (para uma visão ágil) e Requisitos Não Funcionais (para guiar as decisões de arquitetura).
