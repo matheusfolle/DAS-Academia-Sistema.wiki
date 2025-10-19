@@ -18,7 +18,7 @@ Nesta seção, detalhamos os Requisitos Funcionais, as Estórias de Usuário e o
 
 ### 1.1. Requisitos Funcionais (RF)
 
-A seguir, listamos os requisitos funcionais do sistema (Item 1), que descrevem o que o software deve ser capaz de fazer:
+A seguir, listamos os requisitos funcionais do sistema, que descrevem o que o software deve ser capaz de fazer:
 
 * **RF01:** O sistema deve permitir ao Administrador cadastrar um novo cliente.
 * **RF02:** O sistema deve permitir ao Administrador listar todos os clientes cadastrados.
@@ -40,7 +40,7 @@ A seguir, listamos os requisitos funcionais do sistema (Item 1), que descrevem o
 
 ### 1.2. Estórias do Usuário (US)
 
-As estórias a seguir modelam os requisitos funcionais (Item 2) sob a perspectiva dos atores, conforme solicitado:
+As estórias a seguir modelam os requisitos funcionais sob a perspectiva dos atores, conforme solicitado:
 
 #### Ator: Administrador (Gerente/Instrutor)
 
