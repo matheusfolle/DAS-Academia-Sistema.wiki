@@ -12,13 +12,35 @@ Este documento representa o Documento de Arquitetura de Software (DAS) para o Si
 
 ## 1. Requisitos
 
-Nesta seção, detalhamos os requisitos do sistema através de Estórias de Usuário (para uma visão ágil) e Requisitos Não Funcionais (para guiar as decisões de arquitetura).
+Nesta seção, detalhamos os Requisitos Funcionais, as Estórias de Usuário e os Requisitos Não Funcionais do sistema.
 
 ---
 
-### 1.1. Estórias do Usuário (US)
+### 1.1. Requisitos Funcionais (RF)
 
-As estórias a seguir descrevem as funcionalidades do sistema sob a perspectiva dos atores que o utilizam, seguindo o formato: "Como [ator], eu quero [ação] para que [benefício]".
+A seguir, listamos os requisitos funcionais do sistema (Item 1), que descrevem o que o software deve ser capaz de fazer:
+
+* **RF01:** O sistema deve permitir ao Administrador cadastrar um novo cliente.
+* **RF02:** O sistema deve permitir ao Administrador listar todos os clientes cadastrados.
+* **RF03:** O sistema deve permitir ao Administrador buscar um cliente por ID.
+* **RF04:** O sistema deve permitir ao Administrador remover o cadastro de um cliente.
+* **RF05:** O sistema deve permitir ao Administrador cadastrar um novo exercício.
+* **RF06:** O sistema deve permitir ao Administrador listar todos os exercícios disponíveis.
+* **RF07:** O sistema deve permitir ao Administrador remover um exercício.
+* **RF08:** O sistema deve permitir ao Administrador gerenciar treinos.
+* **RF09:** O sistema deve permitir ao Cliente montar um novo treino.
+* **RF10:** O sistema deve permitir ao Cliente consultar seus treinos salvos.
+* **RF11:** O sistema deve permitir ao Cliente remover um treino antigo.
+* **RF12:** O sistema deve permitir ao Cliente adicionar exercícios a um treino existente.
+* **RF13:** O sistema deve permitir ao Cliente remover exercícios de um treino existente.
+* **RF14:** O sistema deve permitir ao Cliente consultar os exercícios disponíveis.
+* **RF15:** O sistema deve permitir ao Cliente (opcionalmente) avaliar um treino.
+
+---
+
+### 1.2. Estórias do Usuário (US)
+
+As estórias a seguir modelam os requisitos funcionais (Item 2) sob a perspectiva dos atores, conforme solicitado:
 
 #### Ator: Administrador (Gerente/Instrutor)
 
@@ -40,7 +62,7 @@ As estórias a seguir descrevem as funcionalidades do sistema sob a perspectiva 
 
 ---
 
-### 1.2. Requisitos Não Funcionais (RNF)
+### 1.3. Requisitos Não Funcionais (RNF)
 
 Os seguintes requisitos descrevem os atributos de qualidade e restrições técnicas do sistema, que influenciam diretamente a escolha da arquitetura.
 
